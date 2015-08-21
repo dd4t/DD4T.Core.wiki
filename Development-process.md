@@ -1,6 +1,5 @@
 Once you have decided to contribute to the DD4T code, please read this carefully.
 
-# Development Workflow
 We are using Gitflow. To learn about this workflow, please read up [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
 ## Feature Process
