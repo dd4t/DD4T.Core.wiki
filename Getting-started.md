@@ -1,8 +1,8 @@
 # Installing the DD4T templates
 
 ## Downloading and running the installer
-Download the zip package from [here](https://github.com/dd4t/DD4T.TridionTemplates/releases) and unpack it.
-Run the install-templates.bat and follow the steps. 
+* Download the zip package from [here](https://github.com/dd4t/DD4T.TridionTemplates/releases) and unpack it.
+* Run the install-templates.bat and follow the steps. 
 
 It couldn't be easier!
 
