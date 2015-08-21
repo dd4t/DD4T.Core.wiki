@@ -1,1 +1,1 @@
-How to start contributing
+If you want to contribute to DD4T, we have set a certain process. Please refer to the following [guidelines](https://github.com/dd4t/DD4T.Core/wiki/Development-guidelines). This page will explain our process and will get you on your way, it isn't hard ;-).
