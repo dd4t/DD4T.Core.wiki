@@ -5,12 +5,13 @@ Before you can go open the solution and compile, you will need the following sof
 * [MSBuild Community Tasks](https://github.com/loresoft/msbuildtasks/releases)
 
 Or you can use chocolatey to install everything in one go. Just paste the following lines in a batch file and run as an administrator:
-'''
+
+```
 @powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
 choco install visualstudio2015community -y
 choco install ilmerge -y
 choco install msbuild.communitytasks -y
-'''
+```
 
 After installing it is as simple as opening the solutions and building the projects.
 
@@ -26,3 +27,9 @@ If you have multiple nuget packages to go through and test before pushing, you c
 With each local build in visual studio the nuget packages will be installed into the local repo. This way you can update your packages with your own builds.
 
 > Remember to never push those versions to the develop or master branches. These versions can't be resolved by other systems. 
+
+## SDL Tridion Dependencies
+At this point SDL does not provide a private NuGet repo. For now we have one in place for DD4T on loan by [Incentro](http://www.incentro.com) for the continuous integration build process. The developers won't have access. 
+We've created a solution for this. The DD4T SDL Tridion Providers and the DD4T Templates have dependency directories. Just put the required dll's into those folders and you're set. This will automatically create the nuget directory structure and mock the nuget packages required.
+
+You can check the dll list [here](#TODO).
