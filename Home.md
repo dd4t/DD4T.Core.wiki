@@ -5,6 +5,7 @@ Welcome to the DD4T.Core wiki!
 
 ## Contributing
 [How to contribute](https://github.com/dd4t/DD4T.Core/wiki/How-to-contribute)
+[Setting up your development environment](https://github.com/dd4t/DD4T.Core/wiki/Setting-up-your-development-environment)
 
 ## NuGet Packages
 * [DD4T.Model](https://www.nuget.org/packages/DD4T.Model/) - DD4T ContentModel
