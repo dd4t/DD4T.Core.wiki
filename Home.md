@@ -18,4 +18,5 @@ Welcome to the DD4T.Core wiki!
 * [DD4T.Providers.SDLTridion2011sp1](https://www.nuget.org/packages/DD4T.Providers.SDLTridion2011sp1/) - SDL Tridion 2011 SP1 Content Provider
 * [DD4T.Providers.SDLTridion2013](https://www.nuget.org/packages/DD4T.Providers.SDLTridion2013/) - SDL Tridion 2013 Content Provider
 * [DD4T.Providers.SDLTridion2013sp1](https://www.nuget.org/packages/DD4T.Providers.SDLTridion2013sp1/) - SDL Tridion 2013 SP1 Content Provider
+* [DD4T.Providers.Rest](https://www.nuget.org/packages/DD4T.Providers.Rest/) - DD4T Rest Service provider
 * [DD4T.Templates.Base](https://www.nuget.org/packages/DD4T.Templates.Base/) - DD4T Templates Base for creating DD4T template extensions.
