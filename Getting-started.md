@@ -40,15 +40,47 @@ You are now ready to publish pages.
     * DD4T.Providers.SDLTridion2013
     * DD4T.Providers.SDLTridion2013sp1
     * DD4T.Providers.Rest
-  * These are the DD4T dependencies you need.
-  * Now first you have to finish the Dependency Injection configuration
-    * _**TODO Sia?**_
-  * If you have installed the Rest Service Provider do the following:
-    * _**TODO Sia?**_
+  * These are the DD4T dependencies you need.   
   * If you have installed one of the SDL Tridion Providers do the following:
     * Grab your SDL Tridion Content Delivery DLL's and put them in the bin folder.
     * Grab your SDL Tridion Content Delivery jar files and put them in the bin\lib folder
     * Grab your SDL Tridion Content Delivery Configuration files (cd_storage.conf etc..) and put them in the bin\config folder
     > This could be done differently and provides a way to keep the bin folder clean. There is a way described on my blog [here](http://thois.org/dd4t-ci-creating-deployment-packages/).
+
+## Wire up your application
+The last thing to do is to configure dependency injection for your application. This is done in the Global.asax.cs (which should be in the root folder of your web application).
+
+Add the following code to this class:
+
+
+    public class MvcApplication : HttpApplication
+    {
+        private ILifetimeScope DD4T_Start()
+        {
+            var builder = new ContainerBuilder();
+            builder.UseDD4T();
+
+            // register MVC controllers
+            builder.RegisterControllers(Assembly.GetExecutingAssembly());
+            return builder.Build();
+        }
+
+        protected void Application_Start()
+        {
+            try
+            {
+                var diContainer = DD4T_Start();
+                // set MVC dependency resolver
+                DependencyResolver.SetResolver(new AutofacDependencyResolver(diContainer));
+                XmlConfigurator.Configure();
+            }
+            catch (Exception e)
+            {
+                //LoggerService.Error("caught exception '{0}' while executing PageController.PageModel\r\n{1}", e.Message, e.StackTrace);
+                throw e;
+            }
+        }
+
+
 
 Run the application, you're good to go!
