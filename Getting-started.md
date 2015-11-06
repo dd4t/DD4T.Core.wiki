@@ -7,10 +7,16 @@
 It couldn't be easier!
 
 ## Creating your first Page Template
-_**TODO**_
+Open the SDL Tridion Template Builder (if you don't have it installed, start Internet Explorer and browse to any Tridion CME, then click on the Tools ribbon and download the template builder from there).
+
+Create a page template, give it any name you like, and add the 'Generate dynamic page' DD4T template building block to it. Save and close the template.
 
 ## Creating your first Component Template
-_**TODO**_
+Create a component template, give it any name you like, and add the 'Generate dynamic component presentation' DD4T template building block to it. Save and close the template.
+Open the component template again, but this time from the CME. Link it to one ore more schemas.
+
+You are now ready to publish pages.
+
 
 # Creating a DD4T Web Application with MVC
 * Open Visual Studio
