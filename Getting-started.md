@@ -67,19 +67,12 @@ Add the following code to this class:
 
         protected void Application_Start()
         {
-            try
-            {
-                var diContainer = DD4T_Start();
-                // set MVC dependency resolver
-                DependencyResolver.SetResolver(new AutofacDependencyResolver(diContainer));
-                XmlConfigurator.Configure();
-            }
-            catch (Exception e)
-            {
-                //LoggerService.Error("caught exception '{0}' while executing PageController.PageModel\r\n{1}", e.Message, e.StackTrace);
-                throw e;
-            }
+		var diContainer = DD4T_Start();
+		// set MVC dependency resolver
+		DependencyResolver.SetResolver(new AutofacDependencyResolver(diContainer));
+		XmlConfigurator.Configure();
         }
+    }
 
 
 
