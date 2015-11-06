@@ -67,10 +67,9 @@ Add the following code to this class:
 
         protected void Application_Start()
         {
-		var diContainer = DD4T_Start();
-		// set MVC dependency resolver
-		DependencyResolver.SetResolver(new AutofacDependencyResolver(diContainer));
-		XmlConfigurator.Configure();
+            var diContainer = DD4T_Start();
+            DependencyResolver.SetResolver(new AutofacDependencyResolver(diContainer));
+            XmlConfigurator.Configure();
         }
     }
 
