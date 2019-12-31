@@ -1,4 +1,4 @@
-Welcome to the DD4T wiki!
+# Welcome to the DD4T wiki!
 
 DD4T is a framework on top of a CMS called SDL Tridion Sites. It helps you to develop an MVC web application based on the content you manage in Tridion.
 
@@ -9,7 +9,7 @@ DD4T exists for both .NET and Java. The template building blocks for both flavor
 
 ## Getting started
 
-* [Template installation](template-installation)
+* [Template installation](install-templates)
 * [Getting started with .NET](dotnet-manual)
 * [Getting started with Java](java-manual)
 
