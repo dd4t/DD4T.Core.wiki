@@ -2,7 +2,7 @@ This page describes how to get started with the .NET version of the DD4T 2.0 fra
 
 This manual assumes familiarity with [ASP.NET MVC.](http://www.asp.net/mvc) If you are not familiar with the MVC concepts and framework you should start there before attempting to implement DD4T. You should also have an installation of SDL Tridion Sites / SDL Web (version 8.1 or higher), and at least some schemas and components.
 
-Before you can start building a .NET Web Application with Tridion and DD4T, you need to [install the templates](install-templates).
+Before you can start building a .NET Web Application with Tridion and DD4T, you need to [install the templates](Installing-the-DD4T-templates).
 
 
 # Creating a DD4T Web Application with MVC
