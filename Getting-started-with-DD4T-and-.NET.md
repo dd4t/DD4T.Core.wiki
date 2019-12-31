@@ -154,7 +154,7 @@ Note: the mask '{*url}' matches the entire url, including all slashes (except th
 
 You are now ready to run the application. If all went well, you should be getting a page that looks like this: 
 
-
+![](dd4t-page.png)
 
 
 Of course, this is just a very simple starting point for your website. You need to add your own HTML, CSS, JS, add navigation, create lists of dynamic content, perhaps country and/or language switchers, etc. 
