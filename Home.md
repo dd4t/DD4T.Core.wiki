@@ -11,7 +11,7 @@ DD4T exists for both .NET and Java. The template building blocks for both flavor
 
 * [Template installation](install-templates)
 * [Getting started with .NET](Getting-started-with-DD4T-and-.NET)
-* [Getting started with Java](java-manual)
+* [Getting started with Java](Getting-started-with-DD4T-and-Java)
 
 ## Contributing
 If you want to contribute to DD4T, you can do it in one of the following ways:
