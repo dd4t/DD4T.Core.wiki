@@ -1,12 +1,23 @@
 Welcome to the DD4T wiki!
 
-This wiki serves as both the documentation for application developers using DD4T to build websites and also contains information on how to contribute to the DD4T framework development yourself.
+DD4T is a framework on top of a CMS called SDL Tridion Sites. It helps you to develop an MVC web application based on the content you manage in Tridion.
 
-For information common to both the .NET and Java implementations, please look in the [templates wiki](https://github.com/dd4t/DD4T.TridionTemplates/wiki). 
+At its core DD4T consists of a set of template building block to publish your pages and component presentations to the Tridion Content Data Store as JSON, and a set of .NET libraries which you use in your MVC web application and which retrieve the pages and component presentations from the Tridion Content Data Store and convert them to objects ('ViewModels').
 
-## Using DD4T
-* [Getting started with .NET](https://github.com/dd4t/DD4T.Core/wiki/1.0-Getting-started-with-.NET)
+DD4T exists for both .NET and Java. The template building blocks for both flavors are identical.
+
+
+## Getting started
+
+* [Template installation](template-installation)
+* [Getting started with .NET](dotnet-manual)
+* [Getting started with Java](java-manual)
 
 ## Contributing
-* [How to contribute](https://github.com/dd4t/DD4T.Core/wiki/9.0-How-to-contribute)
-* [Setting up your development environment](https://github.com/dd4t/DD4T.Core/wiki/9.3-Setting-up-your-development-environment)
+If you want to contribute to DD4T, you can do it in one of the following ways:
+
+* Create an issue in one of the [DD4T Github repositories](https://github.com/dd4t/)
+* Fork the code of one of these repositories and submit a pull request
+* Ask a question on [Tridion Stack Exchange](https://tridion.stackexchange.com/questions/tagged/dd4t)
+
+
