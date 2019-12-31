@@ -16,7 +16,7 @@ DD4T exists for both .NET and Java. The template building blocks for both flavor
 ## Contributing
 If you want to contribute to DD4T, you can do it in one of the following ways:
 
-* Create an issue in one of the [DD4T Github repositories](https://github.com/dd4t/)
+* Create an issue in one of the [DD4T GitHub repositories](https://github.com/dd4t/)
 * Fork the code of one of these repositories and submit a pull request
 * Ask a question on [Tridion Stack Exchange](https://tridion.stackexchange.com/questions/tagged/dd4t)
 
