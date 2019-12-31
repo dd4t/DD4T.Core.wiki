@@ -30,6 +30,6 @@ Create a component template, give it any name you like, and add the 'Generate dy
 Open the component template again, but this time from the CME. Link it to one ore more schemas. Also, assign the DD4T Template Metadata schema to it and supply a view name (see above). Don't worry about the controller and action fields for now.
 
 ## What's next
-You are now ready to create some pages and publish them. Once you have done that, you can start building a [.NET application](dotnet-manual) or [Java application](java-manual) to present your content in an MVC web site.
+You are now ready to create some pages and publish them. Once you have done that, you can start building a [.NET application](Getting-started-with-DD4T-and-.NET) or [Java application](Getting-started-with-DD4T-and-Java) to present your content in an MVC web site.
 
 
