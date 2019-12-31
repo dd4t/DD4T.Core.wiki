@@ -1,6 +1,4 @@
-# Getting started with DD4T and Java 
-
-Unfortunately, this Wiki does not contain a step-by-step manual to help you get started with Java. There are however a number of useful blog posts to help you on your way:
+Unfortunately, this Wiki does not contain a step-by-step manual to help you get started with Java (volunteers, anyone?). There are however a number of useful blog posts to help you on your way:
 
 * [Introducing DD4T version 2.0 for Java](http://blog.trivident.com/introducing-dd4t-version-2-0-for-java/)
 * [ViewModels in DD4T for Java](http://blog.trivident.com/viewmodel-functionality-in-dd4t-2-0-for-java/)
