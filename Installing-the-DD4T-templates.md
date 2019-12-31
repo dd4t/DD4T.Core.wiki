@@ -2,9 +2,6 @@ This page describes how to install the template building blocks that are part of
 
 You should have an installation of SDL Tridion Sites / SDL Web (version 8.1 or higher).
 
-
-# Installing the DD4T templates
-
 ## Downloading and running the installer
 * Download the zip package from [here](https://github.com/dd4t/DD4T.TridionTemplates/releases) and unpack it.
 * Be sure to use the template installer that matches your Tridion version
